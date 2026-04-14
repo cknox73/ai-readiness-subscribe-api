@@ -1,0 +1,8 @@
+{
+  "name": "ai-readiness-subscribe-api",
+  "version": "1.0.0",
+  "description": "API for AI Readiness landing page form submissions",
+  "scripts": {
+    "start": "python subscribe_api.py"
+  }
+}

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-readiness-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn subscribe_api:app --bind :$PORT
+    envVars:
+      - key: RESEND_API_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.11.0
